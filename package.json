@@ -1,0 +1,14 @@
+{
+  "name": "com.c0der23.doubleprecisionvectors",
+  "version": "1.0.0",
+  "displayName": "Double Precision Vectors",
+  "description": "A package containing some double precision vector types for use in Unity, adapted from https://github.com/juwonpee/Double-Precision-Vectors",
+  "unity": "2019.1",
+  "dependencies": {
+    "com.unity.mathematics": "1.3.2"
+ },
+  "author": {
+    "name": "c0der23",
+    "url": "https://github.com/EliottDup"
+  }
+}

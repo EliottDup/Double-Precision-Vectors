@@ -1,0 +1,2 @@
+Most of the code here is taken from https://github.com/juwonpee/Double-Precision-Vectors, with some slight adaptations that I needed, most of the code from there came from another github repo. 
+I might update this, might also not, not much to be updated tbh
